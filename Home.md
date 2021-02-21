@@ -1,0 +1,1 @@
+Project to capture all submitted issues which are Ideas from the Community.  Submission of Ideas is covered in the [main readme for the repo](https://github.com/chimera-blockchain/chimera-development) and the [Wiki](https://github.com/chimera-blockchain/chimera-development/wiki).
